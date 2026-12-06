@@ -1,0 +1,132 @@
+ .home-ion-shade{background:none}.home-ion-video>video{filter:none;opacity:1}.home-ion-copy{text-shadow:0 1px 6px #000b,0 2px 18px #0009}.home-ion-actions>.button{text-shadow:none}.home-ion-actions>.text-button{filter:drop-shadow(0 1px 3px #0009)}
+
+/* Home only: keep the film unobstructed. Contrast follows the lettering, not the bar. */
+body[data-page=home]:not(.menu-open) .site-header:not(.scrolled){background:transparent;border-color:transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+body[data-page=home]:not(.menu-open) .site-header:not(.scrolled) .desktop-nav a{color:white;text-shadow:0 1px 2px #000e,0 0 4px #000a}
+body[data-page=home]:not(.menu-open) .site-header:not(.scrolled) .brand img{filter:brightness(0) invert(1) drop-shadow(0 1px 2px #000d)}
+body[data-page=home]:not(.menu-open) .site-header:not(.scrolled) .menu-button span{background:white;box-shadow:0 1px 2px #000d}
+body[data-page=home].menu-open .site-header{background:#150030}
+#home-ion-title{text-shadow:0 1px 6px rgb(0 0 0 / 55%),0 2px 18px rgb(0 0 0 / 45%)}
+#home-ion-title>span{text-shadow:0 1px 6px #000b,0 2px 18px #0009}
+
+#home-eyecare{color-scheme:light;background:rgb(183,183,183);color:#150030;--ink:#150030}
+#home-eyecare .hero-content .eyebrow{color:#150030}#home-eyecare .hero-grid i{background:linear-gradient(transparent,#c3cdd040,transparent)}
+#home-eyecare .button-dark{color:white;background:#150030;border-color:#150030}#home-eyecare .button-dark:hover{color:white;background:#432655;border-color:#432655}
+#home-eyecare .text-button{color:#150030;border-color:#15003066}#home-eyecare .play-mini{border-color:#15003099}
+/* v3: one horizontal feather, one eased vertical edge mask. Product remains unblurred. */
+#home-eyecare .hero-media{-webkit-mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.03) 2%,rgba(0,0,0,.12) 4%,rgba(0,0,0,.3) 6%,rgba(0,0,0,.55) 8%,rgba(0,0,0,.77) 10%,rgba(0,0,0,.92) 12%,rgba(0,0,0,.985) 14%,#000 17%,#000 82%,rgba(0,0,0,.985) 86%,rgba(0,0,0,.92) 89%,rgba(0,0,0,.77) 92%,rgba(0,0,0,.55) 94%,rgba(0,0,0,.3) 96%,rgba(0,0,0,.12) 98%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.03) 2%,rgba(0,0,0,.12) 4%,rgba(0,0,0,.3) 6%,rgba(0,0,0,.55) 8%,rgba(0,0,0,.77) 10%,rgba(0,0,0,.92) 12%,rgba(0,0,0,.985) 14%,#000 17%,#000 82%,rgba(0,0,0,.985) 86%,rgba(0,0,0,.92) 89%,rgba(0,0,0,.77) 92%,rgba(0,0,0,.55) 94%,rgba(0,0,0,.3) 96%,rgba(0,0,0,.12) 98%,transparent 100%)}
+#home-eyecare::after{background:linear-gradient(90deg,rgb(183,183,183) 0%,rgb(183,183,183) 26%,rgba(183,183,183,.993) 31%,rgba(183,183,183,.97) 36%,rgba(183,183,183,.93) 40%,rgba(183,183,183,.86) 44%,rgba(183,183,183,.74) 48%,rgba(183,183,183,.6) 52%,rgba(183,183,183,.44) 56%,rgba(183,183,183,.3) 60%,rgba(183,183,183,.18) 64%,rgba(183,183,183,.09) 68%,rgba(183,183,183,.035) 72%,rgba(183,183,183,.009) 76%,rgba(183,183,183,0) 80%)}
+#home-eyecare .hero-media video{filter:none}
+@media(max-width:760px){#home-eyecare::after{background:none}#home-eyecare .hero-media{-webkit-mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.015) 3%,rgba(0,0,0,.06) 6%,rgba(0,0,0,.16) 9%,rgba(0,0,0,.32) 12%,rgba(0,0,0,.53) 15%,rgba(0,0,0,.74) 18%,rgba(0,0,0,.9) 21%,rgba(0,0,0,.98) 24%,#000 28%,#000 81%,rgba(0,0,0,.98) 85%,rgba(0,0,0,.9) 88%,rgba(0,0,0,.74) 91%,rgba(0,0,0,.53) 94%,rgba(0,0,0,.25) 97%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.015) 3%,rgba(0,0,0,.06) 6%,rgba(0,0,0,.16) 9%,rgba(0,0,0,.32) 12%,rgba(0,0,0,.53) 15%,rgba(0,0,0,.74) 18%,rgba(0,0,0,.9) 21%,rgba(0,0,0,.98) 24%,#000 28%,#000 81%,rgba(0,0,0,.98) 85%,rgba(0,0,0,.9) 88%,rgba(0,0,0,.74) 91%,rgba(0,0,0,.53) 94%,rgba(0,0,0,.25) 97%,transparent 100%)}}
+
+#home-eyecare h1,#home-eyecare .hero-korean{color:#150030}
+.product-image.spray>img{mix-blend-mode:normal;object-fit:contain;padding:28px 0}
+
+.home-closing-films.closing-section.closing-with-product{grid-template-columns:1fr 1fr;padding-top:90px;padding-bottom:90px}
+.home-use-films{display:grid;grid-template-rows:1fr 1fr;gap:18px;width:100%;min-width:0}
+.home-use-film{margin:0;position:relative;aspect-ratio:16/9;overflow:hidden;background:#150030}
+.home-use-film>video{width:100%;height:100%;object-fit:cover;display:block}
+.home-use-film>figcaption{position:absolute;left:16px;bottom:13px;font:9px Arial,sans-serif;letter-spacing:.14em;color:#fff;text-shadow:0 1px 4px #000c}
+@media(max-width:760px){.home-closing-films.closing-section.closing-with-product{padding-top:66px;padding-bottom:52px}.home-use-films{gap:12px}.home-use-film>figcaption{font-size:7px;left:12px;bottom:10px}}
+body[data-page=home] main section#products{background-color:#2e2844}body[data-page=home] #products .product-image{background-color:transparent}
+.product-image.spray>img{padding:22px 0}
+
+/* v31: softer shadows on the first home film (about 30% lighter). */
+body[data-page=home]:not(.menu-open) .site-header:not(.scrolled) .desktop-nav a{text-shadow:0 1px 2px rgb(0 0 0 / 62%),0 0 4px rgb(0 0 0 / 45%)}
+body[data-page=home]:not(.menu-open) .site-header:not(.scrolled) .brand img{filter:brightness(0) invert(1) drop-shadow(0 1px 2px rgb(0 0 0 / 55%))}
+body[data-page=home]:not(.menu-open) .site-header:not(.scrolled) .menu-button span{box-shadow:0 1px 2px rgb(0 0 0 / 55%)}
+.home-ion-copy{text-shadow:0 1px 6px rgb(0 0 0 / 50%),0 2px 18px rgb(0 0 0 / 40%)}
+#home-ion-title{text-shadow:0 1px 6px rgb(0 0 0 / 38%),0 2px 18px rgb(0 0 0 / 30%)}
+#home-ion-title>span{text-shadow:0 1px 6px rgb(0 0 0 / 50%),0 2px 18px rgb(0 0 0 / 40%)}
+.home-ion-actions>.text-button{filter:drop-shadow(0 1px 3px rgb(0 0 0 / 40%))}
+/* v32 */
+body[data-page=home] #home-eyecare-landing{border-top:1px solid #fff;border-bottom:1px solid #fff}
+
+body[data-page=home] #home-eyecare-landing h2{font-family:Arial,sans-serif;font-size:clamp(70px,7vw,116px);font-weight:400;letter-spacing:-.055em;line-height:1.1}body[data-page=home] #home-eyecare-landing h2>span{font-family:'Segoe UI','Malgun Gothic',sans-serif;display:block;font-size:22px;letter-spacing:-.04em;margin-top:25px}
+@media(max-width:1050px){body[data-page=home] #home-eyecare-landing h2{font-size:76px}}
+@media(max-width:760px){body[data-page=home] #home-eyecare-landing h2{font-size:61px}body[data-page=home] #home-eyecare-landing h2>span{font-size:17px;margin-top:14px}}
+
+/* v35: 1px white divider between every home section */
+body[data-page=home] main>section{border-top:0;border-bottom:0}
+body[data-page=home] main>section+section{border-top:1px solid #fff}
+
+/* v36: dividers only where requested */
+body[data-page=home] main>section+section{border-top:0}
+body[data-page=home] main>section#home-eyecare-landing{border-top:1px solid #fff;border-bottom:0}
+body[data-page=home] main>section.home-closing-films{border-top:1px solid #48385d;border-bottom:1px solid #48385d}
+
+/* v38: swap backgrounds */
+body[data-page=home] main>section.home-closing-films{background-color:#2e2844}
+body[data-page=home] main section#products{background-color:#150030}
+
+/* v61: EYE CARE section uses the 3D film (background recolored to #150030) as a full-bleed backdrop; no white divider */
+body[data-page=home] main>section#home-eyecare-landing{border-top:0;border-bottom:0;position:relative;overflow:hidden;isolation:isolate}
+#home-eyecare-landing .product-landing-copy{position:relative;z-index:1}
+#home-eyecare-landing .eye-bg-media{position:absolute;top:0;bottom:0;right:-6%;width:74%;z-index:0;pointer-events:none}
+#home-eyecare-landing .eye-bg-media video{width:100%;height:100%;object-fit:cover;object-position:62% 50%;display:block;background:#150030}
+@media(max-width:1050px){#home-eyecare-landing .eye-bg-media{right:-18%;width:92%}}
+@media(max-width:760px){body[data-page=home] main>section#home-eyecare-landing{padding-bottom:min(92vw,430px)}#home-eyecare-landing .eye-bg-media{top:auto;bottom:0;right:0;left:0;width:100%;height:min(92vw,430px)}#home-eyecare-landing .eye-bg-media video{object-position:62% 50%}}#home-eyecare-landing .eye-bg-media{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12%),linear-gradient(180deg,transparent 0,#000 8%,#000 92%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 12%),linear-gradient(180deg,transparent 0,#000 8%,#000 92%,transparent 100%);mask-composite:intersect}
+@media(max-width:760px){#home-eyecare-landing .eye-bg-media{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 92%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 92%,transparent 100%)}}
+/* v63: long, finely stepped fade on the left so the eye cup eases in */
+#home-eyecare-landing .eye-bg-media{-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,0.000) 0%,rgba(0,0,0,0.001) 2.1%,rgba(0,0,0,0.009) 4.2%,rgba(0,0,0,0.027) 6.3%,rgba(0,0,0,0.058) 8.4%,rgba(0,0,0,0.104) 10.5%,rgba(0,0,0,0.163) 12.6%,rgba(0,0,0,0.235) 14.7%,rgba(0,0,0,0.317) 16.8%,rgba(0,0,0,0.407) 18.9%,rgba(0,0,0,0.500) 21%,rgba(0,0,0,0.593) 23.1%,rgba(0,0,0,0.683) 25.2%,rgba(0,0,0,0.765) 27.3%,rgba(0,0,0,0.837) 29.4%,rgba(0,0,0,0.896) 31.5%,rgba(0,0,0,0.942) 33.6%,rgba(0,0,0,0.973) 35.7%,rgba(0,0,0,0.991) 37.8%,rgba(0,0,0,0.999) 39.9%,rgba(0,0,0,1.000) 42%),linear-gradient(180deg,transparent 0,#000 8%,#000 92%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,rgba(0,0,0,0.000) 0%,rgba(0,0,0,0.001) 2.1%,rgba(0,0,0,0.009) 4.2%,rgba(0,0,0,0.027) 6.3%,rgba(0,0,0,0.058) 8.4%,rgba(0,0,0,0.104) 10.5%,rgba(0,0,0,0.163) 12.6%,rgba(0,0,0,0.235) 14.7%,rgba(0,0,0,0.317) 16.8%,rgba(0,0,0,0.407) 18.9%,rgba(0,0,0,0.500) 21%,rgba(0,0,0,0.593) 23.1%,rgba(0,0,0,0.683) 25.2%,rgba(0,0,0,0.765) 27.3%,rgba(0,0,0,0.837) 29.4%,rgba(0,0,0,0.896) 31.5%,rgba(0,0,0,0.942) 33.6%,rgba(0,0,0,0.973) 35.7%,rgba(0,0,0,0.991) 37.8%,rgba(0,0,0,0.999) 39.9%,rgba(0,0,0,1.000) 42%),linear-gradient(180deg,transparent 0,#000 8%,#000 92%,transparent 100%);mask-composite:intersect}
+@media(max-width:760px){#home-eyecare-landing .eye-bg-media{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 92%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 92%,transparent 100%)}}
+
+/* v65: 3D tech film floats on the purple canvas; finely stepped elliptical fade into #150030 */
+#home-eyecare-landing .eye-bg-media{right:-4%;width:70%;-webkit-mask-image:radial-gradient(ellipse 60% 62% at 55% 50%,#000 0%,rgba(0,0,0,1.000) 34%,rgba(0,0,0,0.999) 35.6%,rgba(0,0,0,0.995) 37.2%,rgba(0,0,0,0.984) 38.8%,rgba(0,0,0,0.965) 40.3%,rgba(0,0,0,0.935) 41.9%,rgba(0,0,0,0.896) 43.5%,rgba(0,0,0,0.848) 45.1%,rgba(0,0,0,0.790) 46.7%,rgba(0,0,0,0.725) 48.3%,rgba(0,0,0,0.653) 49.8%,rgba(0,0,0,0.578) 51.4%,rgba(0,0,0,0.500) 53%,rgba(0,0,0,0.422) 54.6%,rgba(0,0,0,0.347) 56.2%,rgba(0,0,0,0.275) 57.8%,rgba(0,0,0,0.210) 59.3%,rgba(0,0,0,0.152) 60.9%,rgba(0,0,0,0.104) 62.5%,rgba(0,0,0,0.065) 64.1%,rgba(0,0,0,0.035) 65.7%,rgba(0,0,0,0.016) 67.3%,rgba(0,0,0,0.005) 68.8%,rgba(0,0,0,0.001) 70.4%,rgba(0,0,0,0.000) 72%);mask-image:radial-gradient(ellipse 60% 62% at 55% 50%,#000 0%,rgba(0,0,0,1.000) 34%,rgba(0,0,0,0.999) 35.6%,rgba(0,0,0,0.995) 37.2%,rgba(0,0,0,0.984) 38.8%,rgba(0,0,0,0.965) 40.3%,rgba(0,0,0,0.935) 41.9%,rgba(0,0,0,0.896) 43.5%,rgba(0,0,0,0.848) 45.1%,rgba(0,0,0,0.790) 46.7%,rgba(0,0,0,0.725) 48.3%,rgba(0,0,0,0.653) 49.8%,rgba(0,0,0,0.578) 51.4%,rgba(0,0,0,0.500) 53%,rgba(0,0,0,0.422) 54.6%,rgba(0,0,0,0.347) 56.2%,rgba(0,0,0,0.275) 57.8%,rgba(0,0,0,0.210) 59.3%,rgba(0,0,0,0.152) 60.9%,rgba(0,0,0,0.104) 62.5%,rgba(0,0,0,0.065) 64.1%,rgba(0,0,0,0.035) 65.7%,rgba(0,0,0,0.016) 67.3%,rgba(0,0,0,0.005) 68.8%,rgba(0,0,0,0.001) 70.4%,rgba(0,0,0,0.000) 72%);-webkit-mask-composite:source-over;mask-composite:add}
+#home-eyecare-landing .eye-bg-media video{object-fit:cover;object-position:50% 50%}
+@media(max-width:1050px){#home-eyecare-landing .eye-bg-media{right:-14%;width:90%}}
+@media(max-width:760px){#home-eyecare-landing .eye-bg-media{right:0;left:0;width:100%;-webkit-mask-image:radial-gradient(ellipse 60% 62% at 55% 50%,#000 0%,rgba(0,0,0,1.000) 34%,rgba(0,0,0,0.999) 35.6%,rgba(0,0,0,0.995) 37.2%,rgba(0,0,0,0.984) 38.8%,rgba(0,0,0,0.965) 40.3%,rgba(0,0,0,0.935) 41.9%,rgba(0,0,0,0.896) 43.5%,rgba(0,0,0,0.848) 45.1%,rgba(0,0,0,0.790) 46.7%,rgba(0,0,0,0.725) 48.3%,rgba(0,0,0,0.653) 49.8%,rgba(0,0,0,0.578) 51.4%,rgba(0,0,0,0.500) 53%,rgba(0,0,0,0.422) 54.6%,rgba(0,0,0,0.347) 56.2%,rgba(0,0,0,0.275) 57.8%,rgba(0,0,0,0.210) 59.3%,rgba(0,0,0,0.152) 60.9%,rgba(0,0,0,0.104) 62.5%,rgba(0,0,0,0.065) 64.1%,rgba(0,0,0,0.035) 65.7%,rgba(0,0,0,0.016) 67.3%,rgba(0,0,0,0.005) 68.8%,rgba(0,0,0,0.001) 70.4%,rgba(0,0,0,0.000) 72%);mask-image:radial-gradient(ellipse 60% 62% at 55% 50%,#000 0%,rgba(0,0,0,1.000) 34%,rgba(0,0,0,0.999) 35.6%,rgba(0,0,0,0.995) 37.2%,rgba(0,0,0,0.984) 38.8%,rgba(0,0,0,0.965) 40.3%,rgba(0,0,0,0.935) 41.9%,rgba(0,0,0,0.896) 43.5%,rgba(0,0,0,0.848) 45.1%,rgba(0,0,0,0.790) 46.7%,rgba(0,0,0,0.725) 48.3%,rgba(0,0,0,0.653) 49.8%,rgba(0,0,0,0.578) 51.4%,rgba(0,0,0,0.500) 53%,rgba(0,0,0,0.422) 54.6%,rgba(0,0,0,0.347) 56.2%,rgba(0,0,0,0.275) 57.8%,rgba(0,0,0,0.210) 59.3%,rgba(0,0,0,0.152) 60.9%,rgba(0,0,0,0.104) 62.5%,rgba(0,0,0,0.065) 64.1%,rgba(0,0,0,0.035) 65.7%,rgba(0,0,0,0.016) 67.3%,rgba(0,0,0,0.005) 68.8%,rgba(0,0,0,0.001) 70.4%,rgba(0,0,0,0.000) 72%)}}
+
+/* v65b: vignette is baked into the film; keep only a soft outer blend */
+#home-eyecare-landing .eye-bg-media{-webkit-mask-image:radial-gradient(ellipse 70% 72% at 55% 50%,#000 55%,rgba(0,0,0,.6) 80%,transparent 100%);mask-image:radial-gradient(ellipse 70% 72% at 55% 50%,#000 55%,rgba(0,0,0,.6) 80%,transparent 100%)}
+
+/* v66: the film is the whole section background */
+#home-eyecare-landing .eye-bg-media{top:0;right:0;bottom:0;left:0;width:auto;height:auto;-webkit-mask-image:none;mask-image:none}
+#home-eyecare-landing .eye-bg-media video{width:100%;height:100%;object-fit:cover;object-position:100% 50%}
+@media(max-width:1050px){#home-eyecare-landing .eye-bg-media{right:0;width:auto}#home-eyecare-landing .eye-bg-media video{object-position:85% 50%}}
+@media(max-width:760px){#home-eyecare-landing .eye-bg-media{top:0;height:auto;-webkit-mask-image:none;mask-image:none}#home-eyecare-landing .eye-bg-media video{object-position:82% 100%}#home-eyecare-landing .eye-bg-media::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#150030 0%,rgba(21,0,48,.85) 38%,rgba(21,0,48,0) 62%)}}@media(max-width:760px){#home-eyecare-landing .eye-bg-media{top:auto;bottom:0;height:min(100vw,460px);-webkit-mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.35) 14%,rgba(0,0,0,.8) 28%,#000 40%);mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.35) 14%,rgba(0,0,0,.8) 28%,#000 40%)}#home-eyecare-landing .eye-bg-media::after{display:none}#home-eyecare-landing .eye-bg-media video{object-position:88% 50%}}
+
+/* v67: background film switched to the real in-use footage (same as eyecare page ritual section) */
+#home-eyecare-landing .eye-bg-media video{object-position:50% 50%;filter:none}
+#home-eyecare-landing .product-landing-copy{text-shadow:0 1px 4px rgb(0 0 0 / 45%),0 2px 12px rgb(0 0 0 / 28%)}
+#home-eyecare-landing .product-landing-copy .button{text-shadow:none}
+@media(max-width:1050px){#home-eyecare-landing .eye-bg-media video{object-position:60% 50%}}
+@media(max-width:760px){#home-eyecare-landing .eye-bg-media video{object-position:60% 50%}}@media(min-width:761px){#home-eyecare-landing .product-landing-copy .eyebrow,#home-eyecare-landing .product-landing-copy>p:not(.eyebrow),#home-eyecare-landing .product-landing-copy h2>span,#home-eyecare-landing .product-landing-copy .text-button{color:#fff}#home-eyecare-landing .product-landing-copy .eyebrow{text-shadow:0 1px 3px rgb(0 0 0 / 55%)}}
+
+/* v68: MEET EYE CARE intro copied from eyecare page, sitting directly above the EYE CARE film */
+body[data-page=home] main>section#home-eyecare-intro{background:#150030;border:0}
+#home-eyecare-intro .product-intro{background:#150030;border:0}
+
+@media(min-width:761px){#home-eyecare-intro-title{white-space:nowrap}}
+
+/* v71: EYE CARE product landing copied from eyecare page (placed after the EYE CARE film) */
+body[data-page=home] #home-eyecare-product h2{font-family:Arial,sans-serif;font-size:clamp(70px,7vw,116px);font-weight:400;letter-spacing:-.055em;line-height:1.1}
+body[data-page=home] #home-eyecare-product h2>span{font-family:'Segoe UI','Malgun Gothic',sans-serif;display:block;font-size:22px;letter-spacing:-.04em;margin-top:25px}
+@media(max-width:1050px){body[data-page=home] #home-eyecare-product h2{font-size:76px}}
+@media(max-width:760px){body[data-page=home] #home-eyecare-product h2{font-size:61px}body[data-page=home] #home-eyecare-product h2>span{font-size:17px;margin-top:14px}}
+body[data-page=home] main>section#home-eyecare-product{border:0}
+/* v67: Dual Ionizer ambient motion graphic */
+#home-ion-intro .ion-landing-image{position:relative;isolation:isolate;overflow:visible}
+#home-ion-intro .ion-landing-image>img{position:relative;z-index:1}
+#home-ion-intro .ion-landing-image .ion-product-sign{position:absolute;z-index:1}
+#home-ion-intro .ion-orbit{position:absolute;left:-22%;right:-22%;top:-18%;bottom:-18%;width:144%;height:136%;z-index:0;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 60%,transparent 100%)}
+body[data-page=home] main>section#home-ion-intro{overflow:hidden}
+@media(max-width:760px){#home-ion-intro .ion-orbit{left:-14%;right:-14%;width:128%;top:-10%;bottom:-10%;height:120%}}
+/* v69: Tromatz-style motion behind the EYE CARE device */
+#home-eyecare-product .product-landing-image{position:relative;isolation:isolate;overflow:visible}
+#home-eyecare-product .product-landing-image>img{position:relative;z-index:1}
+#home-eyecare-product .eye-orbit{position:absolute;left:-30%;right:-30%;top:-14%;bottom:-14%;width:160%;height:128%;z-index:0;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 58%,transparent 100%)}
+body[data-page=home] main>section#home-eyecare-product{overflow:hidden}
+@media(max-width:760px){#home-eyecare-product .eye-orbit{left:-20%;right:-20%;width:140%}}
+/* v70: EYE CARE section uses the same ion-orbit effect as the Dual Ionizer section */
+#home-eyecare-product .ion-orbit{position:absolute;left:-30%;right:-30%;top:-14%;bottom:-14%;width:160%;height:128%;z-index:0;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 60%,transparent 100%)}
+@media(max-width:760px){#home-eyecare-product .ion-orbit{left:-20%;right:-20%;width:140%}}
+/* v71: effects swapped - Dual Ionizer gets the core/streak motion, EYE CARE keeps the ring/particle orbit */
+#home-ion-intro .eye-orbit{position:absolute;left:-22%;right:-22%;top:-18%;bottom:-18%;width:144%;height:136%;z-index:0;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 58%,transparent 100%)}
+@media(max-width:760px){#home-ion-intro .eye-orbit{left:-14%;right:-14%;width:128%;top:-10%;bottom:-10%;height:120%}}
+/* v72: Dual Ionizer effect scaled to 130% (canvas area x1.3, radius kept proportional) */
+#home-ion-intro .eye-orbit{left:-43.6%;right:-43.6%;top:-38.4%;bottom:-38.4%;width:187.2%;height:176.8%}
+@media(max-width:760px){#home-ion-intro .eye-orbit{left:-32%;right:-32%;width:164%;top:-28%;bottom:-28%;height:156%}}
+/* v73: section-wide streak background for the EYE CARE product section (behind copy, rings and device) */
+body[data-page=home] main>section#home-eyecare-product{position:relative;isolation:isolate}
+#home-eyecare-product>.streak-field{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}

@@ -1,0 +1,40 @@
+/* 261206: home product heroes moved to ionizer / eyecare pages (copied from home-films.css + ionizer.css) */
+body #home-eyecare-product :is(h1,h2){font-family:Arial,sans-serif;font-size:clamp(70px,7vw,116px);font-weight:400;letter-spacing:-.055em;line-height:1.1}
+body #home-eyecare-product :is(h1,h2)>span{font-family:'Segoe UI','Malgun Gothic',sans-serif;display:block;font-size:22px;letter-spacing:-.04em;margin-top:25px}
+@media(max-width:1050px){body #home-eyecare-product :is(h1,h2){font-size:76px}}
+@media(max-width:760px){body #home-eyecare-product :is(h1,h2){font-size:61px}body #home-eyecare-product :is(h1,h2)>span{font-size:17px;margin-top:14px}}
+body main>section#home-eyecare-product{border:0}
+#home-ion-intro .ion-landing-image{position:relative;isolation:isolate;overflow:visible}
+#home-ion-intro .ion-landing-image>img{position:relative;z-index:1}
+#home-ion-intro .ion-landing-image .ion-product-sign{position:absolute;z-index:1}
+#home-ion-intro .ion-orbit{position:absolute;left:-22%;right:-22%;top:-18%;bottom:-18%;width:144%;height:136%;z-index:0;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 60%,transparent 100%)}
+body main>section#home-ion-intro{overflow:hidden}
+@media(max-width:760px){#home-ion-intro .ion-orbit{left:-14%;right:-14%;width:128%;top:-10%;bottom:-10%;height:120%}}
+#home-eyecare-product .product-landing-image{position:relative;isolation:isolate;overflow:visible}
+#home-eyecare-product .product-landing-image>img{position:relative;z-index:1}
+#home-eyecare-product .eye-orbit{position:absolute;left:-30%;right:-30%;top:-14%;bottom:-14%;width:160%;height:128%;z-index:0;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 58%,transparent 100%)}
+body main>section#home-eyecare-product{overflow:hidden}
+@media(max-width:760px){#home-eyecare-product .eye-orbit{left:-20%;right:-20%;width:140%}}
+#home-eyecare-product .ion-orbit{position:absolute;left:-30%;right:-30%;top:-14%;bottom:-14%;width:160%;height:128%;z-index:0;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 60%,transparent 100%)}
+@media(max-width:760px){#home-eyecare-product .ion-orbit{left:-20%;right:-20%;width:140%}}
+#home-ion-intro .eye-orbit{position:absolute;left:-22%;right:-22%;top:-18%;bottom:-18%;width:144%;height:136%;z-index:0;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 58%,transparent 100%)}
+@media(max-width:760px){#home-ion-intro .eye-orbit{left:-14%;right:-14%;width:128%;top:-10%;bottom:-10%;height:120%}}
+#home-ion-intro .eye-orbit{left:-43.6%;right:-43.6%;top:-38.4%;bottom:-38.4%;width:187.2%;height:176.8%}
+@media(max-width:760px){#home-ion-intro .eye-orbit{left:-32%;right:-32%;width:164%;top:-28%;bottom:-28%;height:156%}}
+body main>section#home-eyecare-product{position:relative;isolation:isolate}
+#home-eyecare-product>.streak-field{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.home-ion-landing{padding-top:110px;border-top:1px solid #ede7f2}
+.product-landing.home-ion-landing :is(h1,h2){font-family:Arial,sans-serif;font-size:clamp(82px,7.2vw,114px);font-weight:400;line-height:.96;letter-spacing:-.065em}
+.product-landing.home-ion-landing :is(h1,h2)>span{font-family:'Segoe UI','Malgun Gothic',sans-serif;display:block;font-size:20px;line-height:1.5;letter-spacing:-.04em;margin-top:26px}
+@media(min-width:761px) and (max-width:1100px){.product-landing.home-ion-landing :is(h1,h2){font-size:86px}.product-landing.home-ion-landing :is(h1,h2)>span{font-size:17px}}
+@media(max-width:760px){.home-ion-landing{padding-top:60px}.product-landing.home-ion-landing :is(h1,h2){font-size:clamp(60px,16vw,82px);line-height:.99}.product-landing.home-ion-landing :is(h1,h2)>span{font-size:16px;margin-top:21px}}
+/* first section on product pages: no top divider */
+body:not([data-page=home]) main>section#home-ion-intro{border-top:0}
+body:not([data-page=home]) main>section#home-eyecare-product{border-top:0}
+@media(max-width:760px){body:not([data-page=home]) main>section#home-ion-intro{padding-top:110px}}
+/* 261206: product page titles at 80% size, wider letter spacing */
+body:not([data-page=home]) #home-ion-intro h1{font-size:clamp(65.6px,5.76vw,91.2px);letter-spacing:-.015em}
+body:not([data-page=home]) #home-eyecare-product h1{font-size:clamp(56px,5.6vw,92.8px);letter-spacing:-.015em}
+@media(min-width:761px) and (max-width:1100px){body:not([data-page=home]) #home-ion-intro h1{font-size:68.8px}}
+@media(max-width:1050px){body:not([data-page=home]) #home-eyecare-product h1{font-size:60.8px}}
+@media(max-width:760px){body:not([data-page=home]) #home-ion-intro h1{font-size:clamp(48px,12.8vw,65.6px)}body:not([data-page=home]) #home-eyecare-product h1{font-size:48.8px}}

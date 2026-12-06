@@ -1,0 +1,102 @@
+/* Dark canvas. Product assets are kept in their original colors. */
+:root{color-scheme:dark;--brand:#150030;--paper:#150030;--ink:#fff;--muted:#cfc0dd;--line:#ffffff38}
+html,body,main,main section,.site-footer,.closing-section.closing-with-product,.feature-strip,.product-intro,.product-image,.detail-image,.brand-intro-photo,.brand-philosophy-visual,.film-image,.studio-stage,.ion-control-figure,.ion-control-figure>figcaption,.iontech-photo,.iontech-photo figcaption,.iontech-stage,.ion-studio,.ion-studio>video,.tech-sticky,.mobile-menu,.film-dialog,.noscript,.skip-link{background-color:var(--brand)}
+body .site-header.scrolled,.menu-open .site-header{background:var(--brand);border-bottom-color:var(--line)}
+.site-header:not(.scrolled){background:linear-gradient(to bottom,#150030e8,transparent)}
+.site-header .brand img,.site-footer .footer-brand img{filter:brightness(0) invert(1)}
+.desktop-nav a,.store-link,.tech-jump a:hover,.mobile-menu>a[aria-current=page]{color:white}
+.site-header .store-link,.mobile-menu>a.mobile-store-button,.button-dark,.button-light,.mode-chip.selected,.product-card:hover .product-arrow,.home-ion-actions>.button{background:#f8f3fc;color:var(--brand);border-color:#f8f3fc}
+.site-header .store-link:hover,.button-dark:hover,.button-light:hover,.home-ion-actions>.button:hover{background:#ddcde9;border-color:#ddcde9;color:var(--brand)}
+.text-button,.text-button .play-mini,.tech-jump a,.product-arrow,.mode-chip{border-color:#ffffff70}
+.hero::after{background:linear-gradient(90deg,#150030 0%,#150030 26%,#150030f2 35%,#150030c9 44%,#15003066 54%,#15003010 66%,transparent 75%)}
+@media(max-width:760px){.hero::after{background:none}}
+.product-landing-image:before,.ion-landing-image:before,.closing-product-visual:before,.ion-closing .closing-product-visual:before{background:none}
+.detail-image>img,.product-image.spray>img,.brand-intro-photo img,.brand-philosophy-visual img{mix-blend-mode:normal}
+.product-tag,.detail-image-caption,.stage-caption>span,.iontech-stage-caption>span,.iontech-stage-caption>small{background:#150030e8;color:white;box-shadow:0 0 0 4px #150030e8}
+.round-play,.ion-studio .round-play,.round-play:hover{background:#150030df;color:white;border-color:#ffffffa0}
+.iontech-formula,.iontech-modes b,.ion-mode-symbol{color:#ddc7f2}.iontech-bolt i,.iontech-bolt i+i,.iontech-drop i,.ion-dual-symbol i,.ion-dual-symbol i+i{background:#322047;color:#f2e7fa;border-color:#bca7d0}
+.dialog-films>button.selected{background:#ebdeF5;color:var(--brand)}
+.tech-chapter{color:#e1d7e9}.tech-chapter.active{color:white}.mode-bars i{background:#665974}.mode-bars i.lit,.serial i{background:#e1cef2}
+.iontech-flow>li,.iontech-flow>li+li,.iontech-flow,.iontech-modes,.iontech-modes li,.site-footer,.footer-bottom,.iontech,.detail-tab,.ion-control-figure,.brand-intro-photo{border-color:var(--line)}
+.site-footer .seller-info,.site-footer .footer-bottom{color:#d5c8df}.site-footer .footer-bottom>a{color:#fff}
+::selection{background:#e1d4ed;color:var(--brand)}
+.site-header .store-link:focus-visible,a:focus-visible,button:focus-visible{outline-color:#ceaae9}
+body main section[class]{background-color:#150030} .home-ion-actions>.button:hover,.site-header .store-link:hover{color:#150030} .store-link span,.button span{color:inherit}
+
+/* v38: faint section dividers (#48385d) on product pages */
+body[data-page=ionizer] .ion-intro{border-top:1px solid #48385d}
+body[data-page=ionizer] .ion-films{border-top:1px solid #48385d}
+body[data-page=eyecare] .product-intro{border-top:1px solid #48385d}
+body[data-page=eyecare] .feature-strip{border-bottom:1px solid #48385d}
+/* v40: SIGNATURE tag as a white box */
+.product-tag{background:#fff;color:#150030;box-shadow:0 0 0 5px #fff}
+
+/* v43: centered product info on home & Shop */
+#products .product-info,#products .store-note{text-align:center}
+
+/* v47: centered SIGNATURE tag */
+#products .product-tag{left:50%;right:auto;transform:translateX(-50%);text-align:center;white-space:nowrap}
+
+/* v48: SIGNATURE under the copy, roomier spacing */
+#products .product-info .product-tag{position:static;left:auto;transform:none;display:inline-block;margin-top:24px}
+#products .product-info h3{margin-top:14px}
+#products .product-info p{margin-top:12px}
+
+/* v49: small SIGNATURE badge before DUAL IONIZER */
+#products .product-info .product-tag{position:static;left:auto;transform:none;display:inline-block;vertical-align:middle;margin:0 8px 0 0;padding:3px 6px;font-size:7px;line-height:1;letter-spacing:.12em;background:#fff;color:#150030;box-shadow:none}
+#products .product-info .product-tag+span{vertical-align:middle}
+
+/* v50: SIGNATURE sits above DUAL IONIZER with a soft sweeping shine */
+#products .product-info .product-tag{display:table;margin:0 auto 10px;position:relative;overflow:hidden;isolation:isolate}
+#products .product-info .product-tag::after{content:'';position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(100deg,transparent 0%,rgba(198,170,235,.0) 10%,rgba(198,170,235,.85) 50%,rgba(198,170,235,0) 90%,transparent 100%);transform:skewX(-18deg);animation:sigShine 3.2s ease-in-out infinite;pointer-events:none;z-index:1;mix-blend-mode:multiply}
+@keyframes sigShine{0%{left:-60%}55%{left:130%}100%{left:130%}}
+@media(prefers-reduced-motion:reduce){#products .product-info .product-tag::after{animation:none;display:none}}#products .product-info .product-tag+span{display:block;vertical-align:baseline}
+#products .product-info .product-tag{top:auto;left:auto;right:auto;bottom:auto}
+
+/* v51: SIGNATURE floats above, so all three cards' copy lines up; tighter EN/KR name gap */
+#products .product-info{position:relative}
+#products .product-info .product-tag{position:absolute;top:auto;bottom:calc(100% - 14px);left:50%;transform:translateX(-50%);margin:0}
+#products .product-info h3{margin-top:6px}
+#products .product-info>span:not(.product-tag){display:block;line-height:1.5;vertical-align:baseline}
+#products .product-info{align-self:start}
+
+/* v52: more air under the name and above DUAL IONIZER */
+#products .product-info p{margin-top:20px}
+#products .product-info .product-tag{bottom:calc(100% + 8px)}
+
+/* v53: SIGNATURE back above the device, centered and tucked close to it */
+#products .product-image .product-tag{position:absolute;top:30px;bottom:auto;left:50%;right:auto;transform:translateX(-50%);margin:0;display:block;padding:3px 6px;font-size:7px;line-height:1;letter-spacing:.12em;background:#fff;color:#150030;box-shadow:none;overflow:hidden;isolation:isolate;z-index:2;white-space:nowrap}
+#products .product-image .product-tag::after{content:'';position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(100deg,transparent 0%,rgba(198,170,235,0) 10%,rgba(198,170,235,.85) 50%,rgba(198,170,235,0) 90%,transparent 100%);transform:skewX(-18deg);animation:sigShine 3.2s ease-in-out infinite;pointer-events:none;z-index:1;mix-blend-mode:multiply}
+@media(max-width:1150px){#products .product-image .product-tag{top:20px}}
+@media(max-width:760px){#products .product-image .product-tag{top:18px}}
+@media(prefers-reduced-motion:reduce){#products .product-image .product-tag::after{animation:none;display:none}}
+/* v54: more space above the device, faster and more frequent shine */
+#products .product-image .product-tag{top:8px}
+@media(max-width:1150px){#products .product-image .product-tag{top:2px}}
+@media(max-width:760px){#products .product-image .product-tag{top:0}}
+#products .product-image .product-tag::after{animation:sigShineFast 1.4s ease-in-out infinite}
+@keyframes sigShineFast{0%{left:-60%}50%{left:130%}100%{left:130%}}
+@media(prefers-reduced-motion:reduce){#products .product-image .product-tag::after{animation:none;display:none}}
+/* v69: eyecare films section background */
+body[data-page=eyecare] main section#films{background-color:#2e2844}
+
+/* v70: ionizer films section background */
+body[data-page=ionizer] main section#films{background-color:#2e2844}
+
+/* v82: brand intro uses the Dual Ionizer studio film in place of the photo */
+.brand-intro-photo.brand-intro-film{border-color:transparent}
+.brand-intro-photo.brand-intro-film>video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 45%;background:#150030}
+
+/* v83: wider philosophy visual with the 3D technology film */
+@media(min-width:761px){body[data-page=brand] .brand-section{grid-template-columns:46% minmax(0,1fr);gap:5%}body[data-page=brand] .brand-section .brand-body{gap:32px}}
+.brand-philosophy-film>video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%;background:#150030}
+
+/* v86: footer seller info +2pt */
+.site-footer .seller-info{font-size:calc(9px + 2pt)}
+@media(max-width:760px){.site-footer .seller-info{font-size:calc(8px + 2pt)}}
+
+/* v88: brand ritual copy above film, faint brand-section lines, full-bleed footer line */
+body[data-page=brand] .brand-ritual>.product-intro{border-top:0}
+body[data-page=brand] .brand-visual-heading{border-bottom:1px solid rgba(255,255,255,.22)}
+body[data-page=brand] .brand-section{border-bottom:1px solid rgba(255,255,255,.22)}
+.site-footer .footer-bottom{margin-left:calc(-1 * var(--pad));margin-right:calc(-1 * var(--pad));padding-left:var(--pad);padding-right:var(--pad)}

@@ -24,3 +24,5 @@ body[data-page=home] main>section#home-split{position:relative;display:grid;grid
 @media(prefers-reduced-motion:reduce){#home-split .split-media>img{animation:none}}
 /* 261206: title + subtitle + buttons scaled together to 80% */
 #home-split .split-copy{zoom:.8}
+/* 261206: closing heading "당신의 다음 루틴, 노바소닉." at 80% */
+.home-closing-films .closing-copy>h2{zoom:.8}
